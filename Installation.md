@@ -25,6 +25,11 @@ make
 sudo make install
 ```
 
+**To install dependencies**
+```
+make depen
+```
+
 **To uninstall**
 ```
 sudo make uninstall

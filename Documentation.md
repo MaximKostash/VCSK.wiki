@@ -62,3 +62,8 @@ vcsk notes-clear
 ```
 vcsk del-ver ver
 ```
+
+**Clears the history of actions**
+```
+vcsk history-clear
+```
